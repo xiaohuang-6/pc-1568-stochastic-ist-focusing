@@ -11,9 +11,10 @@ Verifies:
     80-dps FLINT/arb-acb verification of finite-time BdG MI evolution.
   - Theorem 2: Exact phase-independent N-soliton time-integrated quartic
     intensity excess J_N = 8 sum_{j<k} |xi_j - xi_k| ln|(lam_j - conj(lam_k))/(lam_j - lam_k)|.
-  - Theorem 3: Positive-definiteness of the Dirichlet Green's kernel K, global
-    well-posedness and Loewner-order kurtosis positivity of the El-Tovbis EOS,
-    sign reversal of the wrong-sign EOS, and 2307.08884 HTML typo demonstration.
+  - Theorem 3: Positive-definiteness of the Dirichlet Green's kernel K,
+    injectivity vs uniform-coercivity bounded invertibility, and Loewner-order
+    kurtosis positivity of the El-Tovbis EOS, sign reversal of the wrong-sign
+    EOS, and 2307.08884 HTML typo demonstration.
   - Theorem 4: 80-dps FLINT/arb certified solutions of the corrected El-Tovbis
     NDR/EOS on all 16 PC-1568 spectral regimes (16x8 certified + 32x16 float64
     cross-check against all 16 packaged shards) and critical condensate factors.

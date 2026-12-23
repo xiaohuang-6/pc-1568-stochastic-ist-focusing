@@ -20,5 +20,5 @@ theorem5_erfc_psurv_t6: pure=0.6853, mixed=0.6177, rad=0.5316, MI=0.9576; shard_
 theorem5_n28_darboux_shift: M_spec=56.4364, M_[-28,28]=21.0113 (0.3723), M_[-80,80]=56.4056 (0.9995)
 theorem6_darboux_vs_cauchy_n3_le: 1e-70 (observed <= 3.55e-77); buggy_n2_err=1.6254
 theorem6_pde3_exact_le: 1e-20 (observed <= 2.54e-24); fd_h1e-4=2.532440e-08 (shard=2.752167e-08)
-candidate_and_proof_tags: 34 keys, 9 CHECK tags PASS
+candidate_and_proof_tags: 38 keys, 9 CHECK tags PASS
 tamper_tests: 10/10 PASSED

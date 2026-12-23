@@ -1,0 +1,24 @@
+PC-1568 VERIFICATION PASSED
+flint_dps: 80
+privacy_and_hygiene: PASS (25 files scanned incl. decompressed .json.gz; 0 CRLF, 0 trailing ws, 0 draft markers, 0 private matches)
+repaired_shards: 16/16 strict finite JSON, 8182244 bytes raw, 1822752 bytes gzip-9-n
+original_jobs_audit: 1/16 strict valid, 1428 nan tokens, 22 inf tokens
+theorem1_exact_laws: #2917 separation PASS, p1/p2/p3 conservation PASS, Wick g1''/g2''/S_I''/S_psi''/kappa''(0)=32*g*P0*Var(k) PASS
+theorem1_bdg_mi_max_err_le: 1e-60 (observed <= 3.53e-78)
+theorem2_shift_sign: dx1=+0.5600 (ex +0.5607), dx2=-0.9400 (ex -0.9345)
+theorem2_j_n_max_rel_err: 0.000004 (5 cases, N=2..3, phase-independent J_N = 8*sum|xi_j-xi_k|*K)
+theorem3_frullani_pd_max_err_le: 1e-10 (observed <= 1.80e-12); K and A_true Cholesky SPD PASS
+theorem3_2307_08884_html_typo_check: ln|(1-i-(2+i))/(1-i+(2+i))| = -0.293893 < 0 (breaks positivity/Galilean invariance)
+theorem3_rarefied_limit_rel_err: 8.230e-07 (dk_rar=[1.337230, 1.337231])
+theorem4_all16_admissible: 16/16 min(sigma*u)>0, rms_true>rms_bare>rms_bad, dk_true>0>dk_bad
+theorem4_task0_16x8_rms: bare=[3.988639, 3.988640], true=[4.018071, 4.018072], bad=[3.959716, 3.959717], alpha_c=[12.4509, 12.4510]
+theorem4_task3_16x8_rms: bare=[3.988639, 3.988640], true=[4.630321, 4.630322], bad=[3.518050, 3.518051]
+theorem4_task3_16x8_dk: true=[0.814125, 0.814126], bad=[-0.611181, -0.611180], k_id=[2.335243, 2.335244], alpha_c=[2.1032, 2.1033]
+theorem4_task15_16x8_rms: bare=[2.393183, 2.393184], true=[2.882855, 2.882856], bad=[2.052345, 2.052346], alpha_c=[2.5363, 2.5364]
+theorem4_shard_f64_32x16_max_abs_diff: 0.000840
+theorem5_erfc_psurv_t6: pure=0.6853, mixed=0.6177, rad=0.5316, MI=0.9576; shard_offset=[+0.0257, +0.0750]
+theorem5_n28_darboux_shift: M_spec=56.4364, M_[-28,28]=21.0113 (0.3723), M_[-80,80]=56.4056 (0.9995)
+theorem6_darboux_vs_cauchy_n3_le: 1e-70 (observed <= 3.55e-77); buggy_n2_err=1.6254
+theorem6_pde3_exact_le: 1e-20 (observed <= 2.54e-24); fd_h1e-4=2.532440e-08 (shard=2.752167e-08)
+candidate_and_proof_tags: 34 keys, 9 CHECK tags PASS
+tamper_tests: 10/10 PASSED
